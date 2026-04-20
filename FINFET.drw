@@ -1,0 +1,317 @@
+<Device2D>
+  <DrawingItems>
+    <PolylineItem>
+      <role>
+        <qvString>DrawingRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <points>
+        <qvList>
+          <qvPoint>440 50</qvPoint>
+          <qvPoint>480 50</qvPoint>
+          <qvPoint>480 60</qvPoint>
+          <qvPoint>440 60</qvPoint>
+          <qvPoint>440 50</qvPoint>
+        </qvList>
+      </points>
+    </PolylineItem>
+    <PolylineItem>
+      <role>
+        <qvString>DrawingRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <points>
+        <qvList>
+          <qvPoint>480 50</qvPoint>
+          <qvPoint>485 50</qvPoint>
+          <qvPoint>485 60</qvPoint>
+          <qvPoint>480 60</qvPoint>
+          <qvPoint>480 50</qvPoint>
+        </qvList>
+      </points>
+    </PolylineItem>
+    <PolylineItem>
+      <role>
+        <qvString>DrawingRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <points>
+        <qvList>
+          <qvPoint>440 50</qvPoint>
+          <qvPoint>435 50</qvPoint>
+          <qvPoint>435 60</qvPoint>
+          <qvPoint>440 60</qvPoint>
+          <qvPoint>440 50</qvPoint>
+        </qvList>
+      </points>
+    </PolylineItem>
+    <PolylineItem>
+      <role>
+        <qvString>DrawingRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <points>
+        <qvList>
+          <qvPoint>435 50</qvPoint>
+          <qvPoint>485 50</qvPoint>
+          <qvPoint>485 46</qvPoint>
+          <qvPoint>435 46</qvPoint>
+          <qvPoint>435 50</qvPoint>
+        </qvList>
+      </points>
+    </PolylineItem>
+    <PolylineItem>
+      <role>
+        <qvString>DrawingRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <points>
+        <qvList>
+          <qvPoint>435 60</qvPoint>
+          <qvPoint>485 60</qvPoint>
+          <qvPoint>485 64</qvPoint>
+          <qvPoint>435 64</qvPoint>
+          <qvPoint>435 60</qvPoint>
+        </qvList>
+      </points>
+    </PolylineItem>
+    <PolylineItem>
+      <role>
+        <qvString>DrawingRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <points>
+        <qvList>
+          <qvPoint>450 46</qvPoint>
+          <qvPoint>470 46</qvPoint>
+          <qvPoint>470 48</qvPoint>
+          <qvPoint>450 48</qvPoint>
+          <qvPoint>450 46</qvPoint>
+        </qvList>
+      </points>
+    </PolylineItem>
+    <PolylineItem>
+      <role>
+        <qvString>DrawingRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <points>
+        <qvList>
+          <qvPoint>450 64</qvPoint>
+          <qvPoint>470 64</qvPoint>
+          <qvPoint>470 62</qvPoint>
+          <qvPoint>450 62</qvPoint>
+          <qvPoint>450 64</qvPoint>
+        </qvList>
+      </points>
+    </PolylineItem>
+  </DrawingItems>
+  <LabelItems>
+    <RegionLabelItem>
+      <role>
+        <qvString>LabelRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <point>
+        <qvPoint>443.8152720621856 47.64151806127115</qvPoint>
+      </point>
+      <label>
+        <qvString>Ox1</qvString>
+      </label>
+      <material>
+        <qvString>SiO2</qvString>
+      </material>
+      <color>
+        <qvColor>ff7d0505</qvColor>
+      </color>
+      <area-constraint>
+        <qvFloat>100</qvFloat>
+      </area-constraint>
+    </RegionLabelItem>
+    <RegionLabelItem>
+      <role>
+        <qvString>LabelRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <point>
+        <qvPoint>444.2834933699131 62.03932327389117</qvPoint>
+      </point>
+      <label>
+        <qvString>Ox2</qvString>
+      </label>
+      <material>
+        <qvString>SiO2</qvString>
+      </material>
+      <color>
+        <qvColor>ff7d0505</qvColor>
+      </color>
+      <area-constraint>
+        <qvFloat>100</qvFloat>
+      </area-constraint>
+    </RegionLabelItem>
+    <RegionLabelItem>
+      <role>
+        <qvString>LabelRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <point>
+        <qvPoint>460.2030178326474 47.0562414266118</qvPoint>
+      </point>
+      <label>
+        <qvString>Gate1</qvString>
+      </label>
+      <material>
+        <qvString>NPolySi</qvString>
+      </material>
+      <color>
+        <qvColor>ffb31585</qvColor>
+      </color>
+      <area-constraint>
+        <qvFloat>10000</qvFloat>
+      </area-constraint>
+    </RegionLabelItem>
+    <RegionLabelItem>
+      <role>
+        <qvString>LabelRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <point>
+        <qvPoint>459.676268861454 63.09282121627801</qvPoint>
+      </point>
+      <label>
+        <qvString>Gate2</qvString>
+      </label>
+      <material>
+        <qvString>NPolySi</qvString>
+      </material>
+      <color>
+        <qvColor>ffb31585</qvColor>
+      </color>
+      <area-constraint>
+        <qvFloat>10000</qvFloat>
+      </area-constraint>
+    </RegionLabelItem>
+    <RegionLabelItem>
+      <role>
+        <qvString>LabelRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <point>
+        <qvPoint>437.6698673982625 54.78189300411523</qvPoint>
+      </point>
+      <label>
+        <qvString>Source</qvString>
+      </label>
+      <material>
+        <qvString>Al</qvString>
+      </material>
+      <color>
+        <qvColor>ff4d7f94</qvColor>
+      </color>
+      <area-constraint>
+        <qvFloat>10000</qvFloat>
+      </area-constraint>
+    </RegionLabelItem>
+    <RegionLabelItem>
+      <role>
+        <qvString>LabelRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <point>
+        <qvPoint>482.5020576131687 54.43072702331962</qvPoint>
+      </point>
+      <label>
+        <qvString>Drain</qvString>
+      </label>
+      <material>
+        <qvString>Al</qvString>
+      </material>
+      <color>
+        <qvColor>ff4d7f94</qvColor>
+      </color>
+      <area-constraint>
+        <qvFloat>10000</qvFloat>
+      </area-constraint>
+    </RegionLabelItem>
+    <RegionLabelItem>
+      <role>
+        <qvString>LabelRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <point>
+        <qvPoint>460.1444901691815 54.95747599451303</qvPoint>
+      </point>
+      <label>
+        <qvString>Channel</qvString>
+      </label>
+      <material>
+        <qvString>Si</qvString>
+      </material>
+      <color>
+        <qvColor>ffffb6c1</qvColor>
+      </color>
+      <area-constraint>
+        <qvFloat>4</qvFloat>
+      </area-constraint>
+    </RegionLabelItem>
+  </LabelItems>
+  <MeshCtrlItems/>
+  <ProfileItems/>
+  <AnnotationItems>
+    <RulerItem>
+      <role>
+        <qvString>AnnotationRole</qvString>
+      </role>
+      <pos>
+        <qvPoint>0 0</qvPoint>
+      </pos>
+      <points>
+        <qvList>
+          <qvPoint>440 50</qvPoint>
+          <qvPoint>480 50</qvPoint>
+        </qvList>
+      </points>
+    </RulerItem>
+  </AnnotationItems>
+  <DataSets/>
+  <ViewSettings>
+    <length-unit unit="um"/>
+    <opaque-mode opaque="0"/>
+    <arc-conversion>
+      <arc-to-poly>
+        <qvInt>15</qvInt>
+      </arc-to-poly>
+      <spline-to-poly>
+        <qvInt>6</qvInt>
+      </spline-to-poly>
+    </arc-conversion>
+  </ViewSettings>
+</Device2D>
